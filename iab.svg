@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" width="320" height="180" role="img" aria-labelledby="title desc">
+  <title id="title">Closed-loop control</title>
+  <desc id="desc">A controller acts on a system. The measured output is subtracted from the reference to update the controller.</desc>
+  <rect width="320" height="180" fill="#f5f9fd"/>
+  <g stroke="#0b1e43" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle">
+    <path d="M15 78H44M68 78H86M166 78H188M252 78H303"/>
+    <path d="M38 73L45 78L38 83M80 73L87 78L80 83M182 73L189 78L182 83M297 73L304 78L297 83"/>
+    <circle cx="56" cy="78" r="11" fill="white"/>
+    <path d="M51 73L61 83M61 73L51 83" stroke-width="2"/>
+    <path d="M36 60V68M32 64H40M66 99H73" stroke="#41688f" stroke-width="2"/>
+    <rect x="89" y="44" width="77" height="68" rx="8" fill="#0b1e43"/>
+    <g stroke="white" stroke-width="2.2">
+      <path d="M109 58V84M127 58V84M145 58V84"/>
+      <g fill="#97badb">
+        <circle cx="109" cy="66" r="4"/><circle cx="127" cy="77" r="4"/><circle cx="145" cy="64" r="4"/>
+      </g>
+    </g>
+    <rect x="191" y="44" width="64" height="68" rx="8" fill="#d9e8f7"/>
+    <path fill="#fff" d="M205 61H232V81H205Z"/>
+    <path d="M232 68H242V74H232ZM213 61V81M221 68V73M226 68V73"/>
+    <circle cx="275" cy="78" r="3.5" fill="#0b1e43"/>
+    <path d="M275 82V137H205M125 137H56V93M51 99L56 92L61 99" stroke="#4e749e"/>
+    <g stroke="none" fill="#0b1e43">
+      <text x="26" y="39">Goal</text>
+      <text x="283" y="39">Output</text>
+      <text x="127.5" y="103" fill="white" font-size="13">Controller</text>
+      <text x="223" y="103">System</text>
+      <text x="165" y="142" fill="#345a82">Feedback</text>
+    </g>
+  </g>
+</svg>

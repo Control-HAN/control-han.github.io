@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" width="320" height="180" role="img" aria-labelledby="title desc">
+  <title id="title">Hangul stroke collection</title>
+  <desc id="desc">A stylus traces the Korean syllable ga. Points along each path record its shape and stroke order.</desc>
+  <rect width="320" height="180" fill="#f5f9fd"/>
+  <g stroke="#0b1e43" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle">
+    <rect x="20" y="24" width="115" height="104" rx="7" fill="white" stroke="#bed3ea" stroke-width="1.7"/>
+    <rect x="185" y="24" width="115" height="104" rx="7" fill="white" stroke="#bed3ea" stroke-width="1.7"/>
+    <g stroke="#ccdfef" stroke-dasharray="4 4" stroke-width="1.5">
+      <path d="M77 28V124M24 76H131M242 28V124M189 76H296"/>
+    </g>
+    <g stroke-width="8">
+      <path d="M42 53Q58 57 74 51Q73 84 41 99M94 38Q97 72 94 111M96 71L114 69"/>
+    </g>
+    <g transform="translate(112 71) rotate(39)">
+      <rect x="-5" y="-55" width="10" height="43" rx="2" fill="#000080"/>
+      <path d="M-5 -12L0 0L5 -12Z" fill="white"/>
+      <path d="M-4 -48H4" stroke="#d2e5f8"/>
+    </g>
+    <path d="M147 76H173M166 69L174 76L166 83" stroke="#000080" stroke-width="3"/>
+    <g transform="translate(165)">
+      <path d="M42 53Q58 57 74 51Q73 84 41 99M94 38Q97 72 94 111M96 71L114 69" stroke-width="3.8" stroke="#4777a7"/>
+      <g stroke="#000080" fill="white" stroke-width="2">
+        <circle cx="42" cy="53" r="3.2"/><circle cx="58" cy="54.5" r="3.2"/><circle cx="74" cy="51" r="3.2"/>
+        <circle cx="71.5" cy="66.4" r="3.2"/><circle cx="65" cy="79" r="3.2"/><circle cx="55" cy="90" r="3.2"/><circle cx="41" cy="99" r="3.2"/>
+        <circle cx="94" cy="38" r="3.2"/><circle cx="95" cy="54" r="3.2"/><circle cx="95.5" cy="71" r="3.2"/><circle cx="95" cy="90" r="3.2"/><circle cx="94" cy="111" r="3.2"/>
+        <circle cx="114" cy="69" r="3.2"/>
+      </g>
+    </g>
+    <g stroke="none" fill="#0b1e43">
+      <text x="77" y="153">Handwriting</text>
+      <text x="242" y="153">Stroke data</text>
+    </g>
+  </g>
+</svg>

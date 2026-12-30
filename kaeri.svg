@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" width="320" height="180" role="img" aria-labelledby="title desc">
+  <title id="title">Robust attitude control</title>
+  <desc id="desc">A quadrotor maintains its orientation despite disturbances. The shield represents robust control.</desc>
+  <rect width="320" height="180" fill="#f5f9fd"/>
+  <g stroke="#0b1e43" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle">
+    <circle cx="162" cy="81" r="63" fill="#e4effa" stroke="none"/>
+    <circle cx="162" cy="81" r="53" stroke="#bdd4ec" stroke-width="1.6" stroke-dasharray="4 6"/>
+    <g stroke="#557da8" stroke-width="2.3">
+      <path d="M20 65H51C66 65 65 48 54 48Q48 48 46 53M32 76H74M19 87H55C68 87 68 101 57 101Q52 101 50 97"/>
+      <path d="M221 94H283M76 94H108" stroke-dasharray="5 6"/>
+    </g>
+    <g fill="#fff">
+      <path d="M138 88L132 107H122M186 88L192 107H202" stroke-width="4"/>
+      <path d="M139 73L105 62V55H116V61L148 67M185 73L219 62V55H208V61L176 67" fill="#819fc3"/>
+      <path d="M110 55V49M213 55V49"/>
+      <path d="M92 49H128M195 49H231" stroke-width="4"/>
+      <path d="M147 84L103 79V70H92V86L148 95M177 84L221 79V70H232V86L176 95" fill="#c0d6ef"/>
+      <path d="M97 70V64M227 70V64"/>
+      <path d="M76 64H118M206 64H248" stroke-width="4"/>
+      <path d="M136 72Q162 55 188 72L192 86L184 95H140L132 86Z" fill="#0b1e43"/>
+      <rect x="150" y="77" width="24" height="10" rx="5" stroke="none"/>
+    </g>
+    <path d="M246 88Q260 85 270 78Q280 85 294 88V105Q294 124 270 135Q246 124 246 105Z" stroke="white" stroke-width="3" fill="#000080"/>
+    <path d="M259 104L267 112L281 97" stroke="white" stroke-width="4"/>
+    <text x="160" y="158" stroke="none" fill="#0b1e43" font-size="15">Robust attitude control</text>
+  </g>
+</svg>

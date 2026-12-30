@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <title>Industry and university research collaboration</title>
+  <rect width="320" height="180" fill="#f3f7fc"/>
+  <g stroke="#0b1e43" stroke-width="3">
+    <path fill="#fff" d="M33 70L74 48L115 70ZM39 113H109V120H39Z"/>
+    <path stroke-width="6" d="M49 78V105M66 78V105M83 78V105M100 78V105"/>
+    <path fill="#fff" d="M205 120V86L230 71V86L254 71V86L266 80V49H278V120Z"/>
+    <path d="M221 99H228M240 99H247M259 99H266M28 120H120M199 120H289"/>
+  </g>
+  <g stroke="#356998" stroke-width="3.6"><path d="M130 74H189L182 67M190 94H131L138 101"/></g>
+  <g text-anchor="middle" font-family="Arial,sans-serif" font-weight="600" font-size="13" fill="#0b1e43">
+    <text x="74" y="144">University</text><text x="244" y="144">Industry</text>
+  </g>
+</svg>

@@ -1,5 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
-  <path d="M9 47C-2 28 27 3 46 11S58 42 40 51C29 57 19 55 13 51" stroke="#162d46" stroke-width="3.8" stroke-linecap="round"/>
-  <path d="M3 33h12l6-14 9 28 9-24 5 10h17" stroke="#e9a10a" stroke-width="3.8" stroke-linejoin="round" stroke-linecap="round"/>
-  <circle cx="46" cy="11" r="5.6" fill="#162d46"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <title>DSCL · Two grippers, one handoff</title>
+  <defs>
+    <path id="grip" d="M15 91A56 56 0 0 1 100 21Q106 27 100 34L84 50Q81 53 77 51L70 46H61L57 49C54 51 52 48 54 46L60 39Q62 37 65 37H76Q80 37 80 33V29Q80 26 76 26H64A38 38 0 0 0 27 73Q28 78 25 81Z"/>
+  </defs>
+  <use href="#grip" fill="#091d43"/>
+  <use href="#grip" transform="rotate(180 64 64)" fill="#142986"/>
+  <rect x="56" y="56" width="16" height="16" rx="2" transform="rotate(45 64 64)" fill="#091d43"/>
 </svg>

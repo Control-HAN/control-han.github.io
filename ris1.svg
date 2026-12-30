@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" width="320" height="180" role="img" aria-labelledby="title desc">
+  <title id="title">Sensorless crop harvesting</title>
+  <desc id="desc">A mobile manipulator estimates contact force to regulate the grip of its harvesting tool.</desc>
+  <rect width="320" height="180" fill="#f5f9fd"/>
+  <g stroke="#0b1e43" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle">
+    <path d="M26 122H294" stroke="#c2d8ed" stroke-width="2"/>
+    <path d="M253 122Q239 95 257 71Q283 42 262 21M265 44Q251 31 220 44Q210 49 210 59" stroke="#466f9a" stroke-width="3.3"/>
+    <g fill="#83a7ca" stroke="#4b759d" stroke-width="2">
+      <path d="M265 42Q289 42 292 22Q266 18 265 42ZM265 33Q246 32 243 15Q264 13 265 33ZM249 83Q280 85 287 61Q258 55 249 83ZM247 107Q224 110 217 91Q238 85 247 107Z"/>
+    </g>
+    <path d="M210 55C180 40 184 91 210 91C236 91 240 40 210 55Z" fill="#88b3dc"/>
+    <path d="M201 58L210 54L220 59" stroke-width="3"/>
+    <path d="M81 91L121 32L169 70" stroke-width="19"/>
+    <path d="M81 91L121 32L169 70" stroke="white" stroke-width="13"/>
+    <g fill="#0b1e43">
+      <circle cx="81" cy="91" r="10"/><circle cx="121" cy="32" r="10"/><circle cx="169" cy="70" r="8"/>
+      <rect x="40" y="95" width="84" height="20" rx="6"/>
+    </g>
+    <g fill="#c5ddf7">
+      <circle cx="81" cy="91" r="5"/><circle cx="121" cy="32" r="5"/><circle cx="169" cy="70" r="4"/>
+      <circle cx="56" cy="112" r="10"/><circle cx="109" cy="112" r="10"/>
+    </g>
+    <path d="M73 105H91" stroke="#a2beda"/>
+    <path d="M176 70H182L187 55L196 51M182 70L188 85L198 90" stroke-width="5"/>
+    <path d="M171 44L188 52M182 44L189 52L179 52M173 100L189 91M180 90L190 90L185 99" stroke="#000080" stroke-width="2.3"/>
+    <path d="M113 151H23V56H83M76 50L84 56L76 62" stroke="#547ba5"/>
+    <text x="57" y="42" fill="#0b1e43" stroke="none">Grip control</text>
+    <rect x="113" y="137" width="126" height="28" rx="6" fill="#d9e9f8" stroke="none"/>
+    <path d="M82 116V130H263V151H241M248 145L241 151L248 157" stroke="#547ba5"/>
+    <text x="176" y="156" fill="#0b1e43" stroke="none">Force estimate</text>
+  </g>
+</svg>

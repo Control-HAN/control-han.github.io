@@ -3,7 +3,7 @@
 const lab = {
   email: "hansy@jbnu.ac.kr",
   office: "Engineering Building 4, Room 318",
-  summary: "At Jeonbuk National University, we study how robots can learn from data and move safely when models are incomplete or sensor readings arrive at irregular intervals.",
+  summary: "At Jeonbuk National University, we study how robots can adjust their actions in response to people and other robots. We design feedback controllers that let each partner pursue its own goal while sharing a workspace safely.",
 
   // 첫 화면 소식. link는 선택 사항입니다.
   news: [
@@ -39,30 +39,114 @@ const lab = {
     },
   ],
 
-  // group이 같은 구성원은 자동으로 묶입니다. 사진이 없으면 photo를 생략하세요.
+  // group이 같은 구성원은 자동으로 묶입니다. 학생의 icon은 연구 주제별 도식입니다.
   people: [
     {
       group: "Principal Investigator",
       name: "Seungyong Han",
       korean: "한승용",
       role: "Assistant Professor · Jeonbuk National University",
-      bio: "I study how to design feedback controllers for robots and networked systems. My group combines control theory and machine learning to analyze how sampling, uncertainty and communication affect safety and stability.",
-      photo: "han.png",
+      bio: "I develop self-orchestrating controllers that help robots work safely with people and other robots. Each partner has its own dynamics, intentions and goals. In a shared workspace, a robot might need to slow its reach so a person can finish a precise movement. My goal is for both partners to adapt to each other and complete their own tasks safely.",
+      photo: "han.webp",
       contact: true,
-      links: { "Google Scholar": "https://scholar.google.com/citations?user=fXESAT8AAAAJ&hl=en", "JBNU profile": "https://pure.jbnu.ac.kr/en/persons/seungyong-han/", "GitHub": "https://github.com/Control-HAN" },
+      links: {
+        "Google Scholar": "https://scholar.google.com/citations?user=fXESAT8AAAAJ&hl=en",
+        GitHub: "https://github.com/Control-HAN"
+      },
       history: [
-        ["2024 – present", "Assistant Professor, Jeonbuk National University"],
-        ["2022 – 2024", "Senior Researcher, Korea Atomic Energy Research Institute"],
-        ["2022", "Postdoctoral Researcher, Kyungpook National University"],
-        ["2022", "Ph.D. in Electronics Engineering, Kyungpook National University"],
-        ["2019", "M.S. in Electronics Engineering, Kyungpook National University"],
-        ["2016", "B.S. in Physics, Yeungnam University"],
+        [
+          "2022",
+          "Ph.D. in Electronics Engineering, Kyungpook National University"
+        ],
+        [
+          "2019",
+          "M.S. in Electronics Engineering, Kyungpook National University"
+        ],
+        [
+          "2016",
+          "B.S. in Physics, Yeungnam University"
+        ]
       ],
-      courses: ["Control Engineering", "Numerical Analysis", "AI and Mechanical Systems Control", "Industry Collaborative Capstone Design"],
+      courses: {
+        Undergraduate: [
+          "Numerical Analysis (수치해석)",
+          "Control Engineering (제어공학)",
+          "AI and Mechanical Systems Control (AI-기계융합제어)",
+          "Industry Collaborative Capstone Design (기업연계캡스톤디자인)"
+        ],
+        Graduate: [
+          "Linear Systems (선형시스템)",
+          "Nonlinear Systems (비선형시스템)",
+          "Optimal Control Theory (최적제어이론)",
+          "Digital Control (디지털제어)",
+          "Reinforcement Learning (강화학습)"
+        ]
+      },
+      research: "In my work supported by the National Research Foundation of Korea, I study how a robot can compare a world model’s predictions with real motion, learn the dynamics it missed and adjust its control policy while preserving stability."
     },
-    // { group: "Graduate Students", name: "Name", korean: "이름", role: "M.S. Student", bio: "Research interests" },
-    // { group: "Undergraduate Researchers", name: "Name", bio: "Research interests" },
-    // { group: "Alumni", name: "Name", role: "M.S." },
+    {
+      group: "Graduate Students",
+      name: "Chien Do",
+      role: "M.S. Student",
+      email: "dvachien98@gmail.com",
+      keywords: [
+        "Control barrier functions",
+        "Safe robot manipulation"
+      ],
+      icon: "safety"
+    },
+    {
+      group: "Graduate Students",
+      name: "Hyunseo Cho",
+      korean: "조현서",
+      role: "M.S. Student",
+      email: "dscl.hscho@gmail.com",
+      keywords: [
+        "Vision–language–action models",
+        "Robot manipulation",
+        "Neural filtering"
+      ],
+      icon: "vision"
+    },
+    {
+      group: "Graduate Students",
+      name: "Jaewon Lee",
+      korean: "이재원",
+      role: "Integrated M.S.–Ph.D. Student",
+      email: "dscl.jwlee@gmail.com",
+      keywords: [
+        "Zonotope-based reachability",
+        "Learning-based MPC",
+        "Mobile robots"
+      ],
+      icon: "reach"
+    },
+    {
+      group: "Graduate Students",
+      name: "Hyungu Lim",
+      korean: "임현구",
+      role: "M.S. Student",
+      email: "dscl.hyun9@gmail.com",
+      keywords: [
+        "Robot manipulators",
+        "Contact force estimation",
+        "MuJoCo"
+      ],
+      icon: "force"
+    },
+    {
+      group: "Undergraduate Researchers",
+      name: "Min Jae Moon",
+      korean: "문민재",
+      role: "Undergraduate Researcher",
+      email: "dscl.mjmoon@gmail.com",
+      keywords: [
+        "Mobile robot control",
+        "YOLO-based autonomous docking",
+        "Model predictive control"
+      ],
+      icon: "docking"
+    },
   ],
 
   // 논문은 연도별로 묶입니다. DOI, code, pdf가 없는 경우 해당 줄을 생략합니다.
@@ -311,42 +395,222 @@ const lab = {
     },
   ],
 
-  // 프로젝트. image에는 직접 올린 사진 파일 이름도 사용할 수 있습니다.
+  // 프로젝트. status는 진행 중이면 ongoing, 종료했으면 completed입니다.
+  // image는 저장소의 그림 파일명입니다. 확인되지 않은 값은 null로 둡니다.
   projects: [
     {
+      status: "ongoing",
+      program: "핵심연구 · 기본연구 B",
+      title: "월드모델 기반 로봇의 실세계 적응을 위한 자가조율 제어 방법론",
+      image: "nrf.png",
+      funder: "한국연구재단",
+      budget: "3억 1,500만 원",
+      period: "2026.09 – 2031.08",
+      outputType: "목표 결과물",
+      output: "시뮬레이션과 실제 로봇의 동역학 오차를 반영한 안정성 조건 도출 및 자가조율 제어기 실증"
+    },
+    {
+      status: "ongoing",
+      program: "신진연구 · 유형 B",
+      title: "인간 행동 학습 메커니즘 기반 자율 성장형 전신 제어 프레임워크",
+      image: "jin.png",
+      funder: "한국연구재단",
+      budget: "9억 7,500만 원 (공동과제 총액)",
+      period: "2026.03 – 2031.02",
+      outputType: "목표 결과물",
+      output: "모방학습과 안정성 분석을 결합한 휴머노이드 전신 제어기 개발 및 행동 오차의 자율 학습 검증"
+    },
+    {
+      status: "ongoing",
+      program: "글로벌 TOP100",
+      title: "물리정보 신경망 기반 크로스 임바디먼트 학습 프레임워크 개발",
+      image: "top.png",
+      funder: "전북대학교",
+      budget: "3,000만 원",
+      period: "2026.08 – 2027.01",
+      outputType: "현재 성과",
+      output: "이기종 로봇의 정책 모방학습 및 다중 이동로봇 충돌 회피 시뮬레이션, 국제 공동논문 3편 집필 중"
+    },
+    {
+      status: "ongoing",
+      program: "RHA (S10) · 로봇 파운드리",
+      title: "제조 자율화를 위한 공간인지·이상탐지·최적제어 융합형 경량 로봇지능 기술 개발",
+      image: "rha.svg",
+      funder: "전북대학교",
+      budget: "2억 원 (1차년도 팀 전체)",
+      period: "2026.11 – 2027.02",
+      outputType: "목표 결과물",
+      output: "제조 자율화용 경량 로봇지능 기술 개발, SCI급 논문 2편 및 특허 출원 또는 등록 1건 이상"
+    },
+    {
+      status: "ongoing",
+      program: "AI 최고급 신진연구자 지원",
+      title: "AI 스타펠로우십 지원 · 전북대학교 지역주도형 VITAL센터",
+      image: "ai.png",
+      funder: "과학기술정보통신부·정보통신기획평가원",
+      budget: "115억 5,000만 원 (센터 총액, 기관부담금 포함)",
+      period: "2026.07 – 2031.12",
+      outputType: "현재 성과",
+      output: "반려동물 재활 보조용 PiPER 로봇의 접촉력 추정 시뮬레이션 환경 구축 및 데이터 4,000쌍 평가"
+    },
+    {
+      status: "ongoing",
+      program: "ICE FLEX · 산학연 공동교육",
+      title: "특수목적 모빌리티 열관리×AI 융합 인재양성팀(HEAT)",
+      image: "flex.jpg",
+      funder: "전북대학교",
+      budget: "8,000만 원 (팀 전체)",
+      period: "2026.09 – 2027.02",
+      outputType: "목표 결과물",
+      output: "전동 건설기계 배터리의 예측 기반 열관리 제어 알고리즘 개발, SCIE 논문 2편 및 AIX-PBL 교과목 1개 개설"
+    },
+    {
+      status: "ongoing",
+      program: "글로벌 PBL",
+      title: "JX-SPIRIT · 피지컬 AI 핵심 제어 알고리즘 개발",
+      image: "pbl.png",
+      funder: "전북대학교",
+      budget: "1,300만 원",
+      period: "2026.05 – 2027.02",
+      outputType: "현재 성과",
+      output: "Panda 로봇의 관절 상태 추정 실험 및 비선형 동적 시스템의 물리 상태 추정 기술 특허 출원"
+    },
+    {
+      status: "ongoing",
+      title: "중소기업 공동연구",
+      image: "sme.svg",
+      funder: null,
+      budget: null,
+      period: null,
+      outputType: "결과물",
+      output: null
+    },
+    {
+      status: "completed",
+      program: "RISE · 모빌리티",
+      title: "스마트팜 작업 성능 개선을 위한 시각-언어-행동 모델 기반 전신제어 기술 개발",
+      image: "ris2.svg",
+      funder: "전북대학교 RISE사업단",
+      budget: "500만 원 (계획서 기준)",
+      period: "2026.05.01 – 2026.08.31 (참여연구원 활동기간)",
+      outputType: "계획 결과물",
+      output: "시각·언어·행동 모델 기반 작업 계획과 이동로봇·로봇팔 통합 전신제어 기술"
+    },
+    {
+      status: "completed",
+      title: "멀티파워소스 및 다단변속기 전동화 시스템 효율 검토기법 개발",
+      image: "car.png",
+      funder: "현대자동차·기아",
+      budget: "8,500만 원 (공동과제 총액)",
+      period: "2025.06.23 – 2026.06.19",
+      outputType: "결과물",
+      output: "비선형계획법과 동적계획법 기반 주행 모드 최적화 코드 및 연비 해석 결과"
+    },
+    {
+      status: "completed",
+      program: "신진연구자 역량강화",
+      title: "대규모 언어모델 기반 퍼지 강화학습 프레임워크 개발",
+      image: "young.jpg",
+      funder: "전북대학교",
+      budget: "3,000만 원 (기자재 지원)",
+      period: "2025.07.01 – 2026.01.31",
+      outputType: "결과물",
+      output: "MuJoCo 기반 7축 로봇팔 제어 환경, 퍼지 조율 시스템과 TD-MPC·대규모 언어모델 연동 프레임워크"
+    },
+    {
+      status: "completed",
+      program: "RISE · 기계시스템공학",
+      title: "힘 센서리스 기반 이동식 다관절 로봇의 노지작물 안전 수확 제어시스템 개발",
+      image: "ris1.svg",
+      funder: "전북대학교 RISE사업단",
+      budget: "500만 원 (계획서 기준)",
+      period: "2025.09.01 – 2026.01.31 (참여연구원 활동기간)",
+      outputType: "계획 결과물",
+      output: "이동식 다관절 로봇 모의환경, 접촉력 추정기와 작물 수확용 제어기"
+    },
+    {
+      status: "completed",
+      title: "지능제어시스템 온라인 강의 콘텐츠 제작",
+      image: "lec.svg",
+      funder: "㈜케이브레인컴퍼니",
+      budget: "900만 원",
+      period: "2025.10.13 – 2026.01.31",
+      outputType: "결과물",
+      output: "3학점 온라인 강의의 39차시 강의계획서와 세부설계안"
+    },
+    {
+      status: "completed",
+      title: "안티드론 대상 사이버공격에 강인한 제어 메커니즘 연구개발",
+      image: "kaeri.svg",
+      funder: "한국원자력연구원",
+      budget: "2,058만 원 (부가세 포함)",
+      period: "2025.06.18 – 2025.11.15",
+      outputType: "결과물",
+      output: "무인기 자세 안정화 제어기, MATLAB 시뮬레이션 검증 결과와 최종보고서"
+    },
+    {
+      status: "completed",
+      title: "한글 획 데이터 수집 방법 개발 및 데이터 수집",
+      image: "kimm.svg",
+      funder: "한국기계연구원",
+      budget: "600만 원",
+      period: "2025.08.13 – 2025.09.12",
+      outputType: "결과물",
+      output: "Python 기반 수집 도구, 획 단위로 주석을 단 한글 필기 데이터셋과 수집 방법 보고서"
+    },
+    {
+      status: "completed",
+      title: "IAB 제어공학 융복합교육과정 개발",
+      image: "iab.svg",
+      funder: "전북대학교 글로벌융합대학",
+      budget: "1,300만 원",
+      period: "2024.10.08 – 2025.01.31",
+      outputType: "결과물",
+      output: "강화학습과 제어공학을 연계한 15주 강의계획서, 주차별 교재와 강의 슬라이드"
+    },
+  ],
+
+  // 과제와 구분하여 기존 공개 연구 코드와 영상을 모아 둡니다.
+  resources: [
+    {
+      title: "Self-Orchestrating Control",
+      links: { "Robot handoff animation": "handoff.webm" }
+    },
+    {
       title: "Safe Robotics",
-      question: "How can a robot predict the effect of a joint torque?",
-      text: "We use a seven-joint Panda arm to study how joint positions, velocities and applied torques shape motion. Our models combine rigid-body dynamics with data from the robot to improve motion prediction.",
-      image: "manipulator",
-      links: { "Simulation video": "https://www.youtube.com/watch?v=yvaKDnukAI8", "Code": "https://github.com/Control-HAN/PIML-Panda-Dynamics-Learning-byHan" },
+      links: {
+        "Simulation video": "https://www.youtube.com/watch?v=yvaKDnukAI8",
+        Code: "https://github.com/Control-HAN/PIML-Panda-Dynamics-Learning-byHan"
+      }
     },
     {
       title: "Learning-Based Control",
-      question: "Can a controller predict motion with an incomplete model?",
-      text: "We train a neural ordinary differential equation on irregularly sampled data to estimate unknown dynamics. A model predictive controller then uses these estimates to plan the next control input.",
-      image: "prediction",
-      links: { "Paper": "https://doi.org/10.1016/j.isatra.2025.04.028", "Code": "https://github.com/Control-HAN/Learning-based-MPC" },
+      links: {
+        Paper: "https://doi.org/10.1016/j.isatra.2025.04.028",
+        Code: "https://github.com/Control-HAN/Learning-based-MPC"
+      }
     },
     {
       title: "Cyber-Physical Systems",
-      question: "What happens between sensor updates?",
-      text: "Networked sensors rarely deliver measurements at perfectly regular intervals. We study how to use those measurements to design feedback controllers that keep the system within a specified safe set.",
-      image: "samples",
-      links: { "Paper": "https://doi.org/10.1007/s12555-026-00019-4", "Code": "https://github.com/Control-HAN/Nonuniform-DataDrivenControl" },
+      links: {
+        Paper: "https://doi.org/10.1007/s12555-026-00019-4",
+        Code: "https://github.com/Control-HAN/Nonuniform-DataDrivenControl"
+      }
     },
     {
       title: "Aerial Robotics",
-      question: "How can a drone maintain its attitude when control signals are unreliable?",
-      text: "We investigate fuzzy and event-triggered control for unmanned aerial vehicles. Our simulations examine how uncertainty and disruptions in communication affect attitude tracking.",
-      image: "drone",
-      links: { "ISIE paper": "https://doi.org/10.1109/ISIE54533.2024.10595751", "Project": "https://control-han.github.io/UAV-IT2Fuzzy-Control/", "Code": "https://github.com/Control-HAN/UAV-IT2Fuzzy-Control" },
+      links: {
+        "ISIE paper": "https://doi.org/10.1109/ISIE54533.2024.10595751",
+        Project: "https://control-han.github.io/UAV-IT2Fuzzy-Control/",
+        Code: "https://github.com/Control-HAN/UAV-IT2Fuzzy-Control"
+      }
     },
     {
       title: "Mobile Robots",
-      question: "Can a team of mobile robots follow a leader using intermittent measurements?",
-      text: "We design sampled-data controllers for wheeled robots that must follow a moving leader. We use clock-dependent Lyapunov functions to study how tracking errors evolve between control updates.",
-      image: "mobile",
-      links: { "Tracking paper": "https://doi.org/10.14372/IEMEK.2021.16.4.119", "MPC paper": "https://doi.org/10.5370/KIEE.2018.67.2.308" },
+      links: {
+        "Tracking paper": "https://doi.org/10.14372/IEMEK.2021.16.4.119",
+        "MPC paper": "https://doi.org/10.5370/KIEE.2018.67.2.308"
+      }
     },
   ],
 

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" width="320" height="180" role="img" aria-labelledby="title desc">
+  <title id="title">Vision-language-action control</title>
+  <desc id="desc">Camera observations and a language instruction guide the coordinated motion of a mobile base and arm in a greenhouse.</desc>
+  <rect width="320" height="180" fill="#f5f9fd"/>
+  <g stroke="#0b1e43" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle">
+    <g stroke="#8aaacf" stroke-width="2.2">
+      <path d="M193 125V55L245 20L297 55V125Z" fill="#e7f1fb"/>
+      <path d="M207 51H284M245 22V51L271 51V123M192 86H297" stroke="#c3d9ee"/>
+    </g>
+    <path d="M273 124Q287 100 280 76M280 94Q264 96 262 82Q276 81 280 94ZM281 87Q281 74 293 74Q294 85 281 87Z" stroke="#547da6" fill="#a1c3e3"/>
+    <path d="M221 101L212 60L249 68" stroke-width="14"/>
+    <path d="M221 101L212 60L249 68" stroke="white" stroke-width="9"/>
+    <path d="M249 68L255 71L261 68L269 75M255 71L254 81L260 85" stroke-width="3.5"/>
+    <rect x="195" y="102" width="56" height="17" rx="4" fill="#0b1e43"/>
+    <g fill="#bdd6ef">
+      <circle cx="221" cy="101" r="7"/><circle cx="212" cy="60" r="7"/><circle cx="249" cy="68" r="5"/>
+      <circle cx="205" cy="118" r="7"/><circle cx="239" cy="118" r="7"/>
+    </g>
+    <path d="M198 134H250M204 130L198 134L204 138M244 130L250 134L244 138M224 75Q241 78 241 93M235 89L241 94L245 87" stroke="#4d74a1" stroke-width="2"/>
+    <rect x="20" y="25" width="41" height="29" rx="5" fill="#c2d8ef"/>
+    <path d="M29 24L32 19H48L51 24" fill="#0b1e43"/>
+    <circle cx="40" cy="39" r="9" fill="white"/><circle cx="40" cy="39" r="3.6" fill="#000080" stroke="none"/>
+    <path d="M27 98H55Q62 98 62 105V119Q62 126 55 126H39L28 134V126Q20 126 20 119V105Q20 98 27 98Z" fill="#c2d8ef"/>
+    <path d="M31 108H52M31 116H46"/>
+    <path d="M70 39H83V75H100M94 70L101 75L94 80M70 113H83V93H100M94 88L101 93L94 98M155 84H188M181 78L188 84L181 90"/>
+    <rect x="105" y="55" width="49" height="58" rx="6" fill="#0b1e43"/>
+    <g fill="white" stroke="#92b5d8" stroke-width="1.6">
+      <path d="M114 73L129 101L145 84L129 67L114 95M114 73L129 67M114 95L129 101M114 73L129 84L114 95M129 84H145"/>
+      <circle cx="114" cy="73" r="3.4"/><circle cx="114" cy="95" r="3.4"/>
+      <circle cx="129" cy="67" r="3.4"/><circle cx="129" cy="84" r="3.4"/><circle cx="129" cy="101" r="3.4"/><circle cx="145" cy="84" r="3.4"/>
+    </g>
+    <g stroke="none" fill="#0b1e43">
+      <text x="40" y="73">Vision</text>
+      <text x="42" y="156">Language</text>
+      <text x="129.5" y="132">Model</text>
+      <text x="245" y="156">Action</text>
+    </g>
+  </g>
+</svg>

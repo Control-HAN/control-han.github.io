@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">Closed-loop control for robotic manufacturing</title>
+  <desc id="desc">A camera observes a part on a conveyor. Spatial perception and anomaly detection inform the robot arm’s optimal control.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" orient="auto" markerWidth="4.5" markerHeight="4.5">
+      <path d="M0 0 10 5 0 10Z" fill="#365b8d"/>
+    </marker>
+    <circle id="joint" r="15" fill="#0b1e43" stroke="#0b1e43" stroke-width="3"/>
+    <g id="roller" stroke="#365b8d" stroke-width="3" fill="#fff">
+      <circle r="10"/>
+      <circle r="3" fill="#365b8d" stroke="none"/>
+    </g>
+  </defs>
+  <rect width="640" height="360" fill="#f5f8fc"/>
+  <g fill="none" stroke="#365b8d" stroke-width="4" marker-end="url(#arrow)">
+    <path d="M179 60H232"/>
+    <path d="M408 60H461"/>
+    <path d="M545 119V219Q545 234 537 241L532 246"/>
+    <path d="M95 174V116"/>
+  </g>
+  <g stroke="#0b1e43" stroke-linecap="round" stroke-linejoin="round" stroke-width="4" fill="none">
+    <!-- Depth measurement, anomaly detection, and motion planning. -->
+    <path d="M70 32V18H84M106 18H120V32M120 45V59H106M84 59H70V45"/>
+    <path d="M95 23 110 31V46L95 54 80 46V31Z" fill="#d4e4f7" stroke="#000080" stroke-width="3"/>
+    <path d="M80 31 95 39 110 31M95 39V54" stroke="#000080" stroke-width="3"/>
+    <path d="M287 43H299L306 32 316 53 327 21 337 43H353"/>
+    <circle cx="327" cy="21" r="6" stroke="#000080" fill="white"/>
+    <path d="M517 54C517 19 553 64 562 27" stroke="#000080"/>
+    <circle cx="517" cy="54" r="5" fill="#0b1e43"/>
+    <circle cx="563" cy="26" r="10"/>
+    <circle cx="563" cy="26" r="3" stroke="none" fill="#000080"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="600" fill="#0b1e43" text-anchor="middle">
+    <text x="95" y="83">Spatial<tspan x="95" dy="24">perception</tspan></text>
+    <text x="320" y="83">Anomaly<tspan x="320" dy="24">detection</tspan></text>
+    <text x="545" y="83">Optimal<tspan x="545" dy="24">control</tspan></text>
+  </g>
+  <!-- An observed part and the manipulator that acts on it. -->
+  <path d="M134 200 307 230 252 280Z" fill="#d2e4f8"/>
+  <path d="M134 200 307 230M134 200 252 280" stroke="#7092be" stroke-width="2.5" stroke-dasharray="6 6" fill="none"/>
+  <g stroke="#0b1e43" stroke-width="4" stroke-linejoin="round">
+    <path d="M89 199H101V318H89Z" fill="#bfd1e7"/>
+    <path d="M72 317H118V330H72Z" fill="#0b1e43"/>
+    <g transform="translate(95 191) rotate(19)">
+      <rect x="-29" y="-16" width="48" height="32" rx="6" fill="white"/>
+      <path d="M19-8 39-18V18L19 8Z" fill="#0b1e43"/>
+      <path d="M-18-5H-5" stroke="#365b8d"/>
+    </g>
+    <path d="M164 310H180V330H164ZM396 310H412V330H396Z" fill="#365b8d"/>
+    <rect x="143" y="278" width="291" height="33" rx="16.5" fill="#dce8f5"/>
+    <g transform="translate(162 294.5)">
+      <use href="#roller"/><use href="#roller" x="42"/><use href="#roller" x="84"/>
+      <use href="#roller" x="126"/><use href="#roller" x="168"/><use href="#roller" x="210"/><use href="#roller" x="252"/>
+    </g>
+    <path d="M274 236H326V277H274Z" fill="#365b8d"/>
+    <path d="M315 238V275M276 247H324" stroke="#b5cde8" stroke-width="3"/>
+    <path d="M487 316H567L575 330H479Z" fill="#0b1e43"/>
+    <path d="M504 315V275L550 257V315Z" fill="#b7cee7"/>
+    <path d="M523 270 426 155 300 185" fill="none" stroke-width="34" stroke-linecap="round"/>
+    <path d="M523 270 426 155 300 185" fill="none" stroke="#fff" stroke-width="25" stroke-linecap="round"/>
+    <path d="M513 272 425 166 311 193" fill="none" stroke="#aac2df" stroke-width="5"/>
+    <path d="M288 188H312V211H288Z" fill="#bed1e9"/>
+    <path d="M262 239V217H338V239" fill="none" stroke-width="9"/>
+    <rect x="277" y="205" width="46" height="19" rx="4" fill="#365b8d"/>
+    <use href="#joint" x="300" y="185"/>
+    <use href="#joint" x="426" y="155"/>
+    <circle cx="523" cy="270" r="24" fill="#0b1e43"/>
+    <g fill="#e9f2fc" stroke="none">
+      <circle cx="300" cy="185" r="7"/>
+      <circle cx="426" cy="155" r="8"/>
+      <circle cx="523" cy="270" r="11"/>
+    </g>
+  </g>
+  <path d="M39 332H601" fill="none" stroke="#8ea8c9" stroke-width="3" stroke-linecap="round"/>
+</svg>

@@ -20,19 +20,36 @@
       (n.link ? link(n.link,n.text) : esc(n.text)) + '</span></li>';
   }).join("");
 
+  // Each diagram depicts a student's research area without using a portrait.
+  const icons = {
+    safety: '<path d="M40 8Q52 16 65 17V36Q64 57 40 71Q16 57 15 36V17Q27 16 40 8Z"/><path d="M24 46V33L34 23L49 32V41M44 46V41H54V46"/><circle cx="34" cy="23" r="4"/><circle cx="49" cy="32" r="4"/><path class="accent" d="M29 52H52"/>',
+    vision: '<rect x="12" y="15" width="56" height="43" rx="6"/><path d="M21 31V24H28M52 24H59V31M21 42V49H28M52 49H59V42M30 58L24 66H56L50 58"/><path class="accent" d="M29 30L40 24L51 30V43L40 49L29 43ZM29 30L40 37L51 30M40 37V49"/>',
+    reach: '<path class="accent" d="M8 52L12 42L23 40L31 49L27 59L16 61ZM23 41L30 27L46 25L55 37L48 51L32 53ZM39 28L49 10L66 11L73 29L63 47L46 46Z"/><path d="M11 54Q26 47 38 39T64 21L56 21M64 21L64 29"/><circle cx="19" cy="50" r="3"/><circle cx="38" cy="39" r="3"/>',
+    force: '<path d="M10 64H70M14 64V55H28V64M21 55V39L34 18L57 29V37M50 45V37H64V45"/><circle cx="21" cy="39" r="5"/><circle cx="34" cy="18" r="5"/><circle cx="57" cy="29" r="4"/><path class="accent" d="M57 42V56M51 50L57 56L63 50M45 64V59H69V64"/>',
+    docking: '<path d="M12 33V15H68V33M22 28V22H58V28"/><path class="accent" d="M40 44V30M34 36L40 30L46 36M30 34L21 50M50 34L59 50" stroke-dasharray="3 4"/><rect x="26" y="45" width="28" height="22" rx="6"/><path d="M21 51V61M59 51V61M36 56H44"/>',
+  };
   function member(p) {
-    const portrait = p.photo ? '<img src="' + esc(p.photo) + '" alt="' + esc(p.name) + '">' : "";
-    const timeline = p.history?.map(([date,item]) => '<p><span>' + esc(date) + '</span><span>' + esc(item) + '</span></p>').join("");
-    const courses = p.courses?.map(title => '<li>' + esc(title) + '</li>').join("");
-    return '<article class="member' + (portrait ? '' : ' no-photo') + '">' + portrait +
-      '<div><h3 class="name">' + esc(p.name) + (p.korean ? ' <small lang="ko">' + esc(p.korean) + '</small>' : '') + '</h3>' +
-      (p.role ? '<p class="muted">' + esc(p.role) + '</p>' : '') +
-      (p.bio ? '<p>' + esc(p.bio) + '</p>' : '') +
-      (p.contact ? '<div class="email">' + contact + ' · ' + esc(lab.office) + '</div>' : '') +
-      (p.links ? '<div class="links">' + links(p.links) + '</div>' : '') + '</div></article>' +
-      (timeline || courses ? '<div class="bio">' +
-        (timeline ? '<h3>Education &amp; Appointments</h3>' + timeline : '') +
-        (courses ? '<h3>Teaching</h3><ul>' + courses + '</ul>' : '') + '</div>' : '');
+    const name = '<h3 class="name">' + esc(p.name) +
+      (p.korean ? ' <small lang="ko">' + esc(p.korean) + '</small>' : '') + '</h3>';
+    const role = '<p class="muted">' + esc(p.role) + '</p>';
+    if (p.keywords) {
+      return '<article class="student"><svg viewBox="0 0 80 80" aria-hidden="true">' +
+        (icons[p.icon] || '') + '</svg><div>' + name + role +
+        link('mailto:' + p.email,p.email) + '<p class="keywords">' +
+        p.keywords.map(esc).join(' · ') + '</p></div></article>';
+    }
+    const degrees = p.history.map(([year,item]) => '<p><span>' + esc(year) +
+      '</span><span>' + esc(item) + '</span></p>').join("");
+    const courses = Object.entries(p.courses).map(([level,titles]) =>
+      '<section><h4>' + esc(level) + '</h4><ul>' + titles.map(t =>
+      '<li>' + esc(t) + '</li>').join('') + '</ul></section>').join('');
+    return '<article class="member"><img src="' + esc(p.photo) + '" alt="' + esc(p.name) +
+      '" width="590" height="787"><div>' + name + role +
+      '<p>' + esc(p.bio) + '</p><p>' + esc(p.research) + '</p>' +
+      '<div class="email">' + contact + ' · ' + esc(lab.office) + '</div>' +
+      '<div class="links">' + links(p.links) + '</div></div></article>' +
+      '<div class="bio"><h3>Education</h3>' + degrees +
+      '<h3>Teaching</h3><div class="courses">' + courses + '</div></div>';
   }
   const groups = [...new Set(lab.people.map(p => p.group))];
   $("#roster").innerHTML = groups.map(group => '<h2>' + esc(group) + '</h2>' +
@@ -80,23 +97,29 @@
   });
   renderPapers("all");
 
-  // Small illustrative diagrams for each research area.
-  const icon = {
-    manipulator:'<path d="M35 143h175M57 142v-13h40v13M78 129V99l-26-51 83 14 32 33v13" stroke-width="10"/><g fill="white"><circle cx="78" cy="99" r="11"/><circle cx="52" cy="48" r="12"/><circle cx="135" cy="62" r="11"/></g><path d="M154 124v-16h26v16"/><rect fill="#f2ae1d" stroke="none" x="159" y="125" width="16" height="16"/>',
-    prediction:'<path d="M26 30v110h189" stroke="#b1bdc6" stroke-width="2"/><path d="M26 105Q50 36 85 92T143 78T209 43" stroke="#dc9b11" stroke-dasharray="4 7"/><path d="M26 110Q50 50 85 96T143 79T209 51"/><path d="M105 28v112" stroke="#8499aa" stroke-dasharray="2 6" stroke-width="2"/><circle cx="105" cy="110" r="6" fill="white"/>',
-    samples:'<path d="M23 30v111h193" stroke="#b1bdc6" stroke-width="2"/><path d="M24 116C67 116 61 39 103 65S150 115 209 43" stroke="#e1a01b"/><path d="M24 116H54V97H76V63H114V73H139V88H184V69H208"/><g fill="white">' + [[54,97],[76,63],[114,73],[139,88],[184,69],[208,44]].map(([x,y])=>'<circle cx="'+x+'" cy="'+y+'" r="4"/>').join("")+'</g>',
-    drone:'<path d="M53 59l134 37m-134 0 134-37M53 96V82m134 14V82M53 59V43m134 16V43" stroke-width="6"/><path d="M104 79l-9 28m41-28 9 28m-55 0h13m35 0h13"/><rect x="91" y="65" width="58" height="22" rx="9" fill="#fff"/><g stroke="#d99709"><ellipse cx="53" cy="43" rx="28" ry="6"/><ellipse cx="187" cy="43" rx="28" ry="6"/><ellipse cx="53" cy="82" rx="28" ry="6"/><ellipse cx="187" cy="82" rx="28" ry="6"/></g><path d="M54 134h132" stroke="#a9b8c6" stroke-width="2"/>',
-    mobile:'<path d="M23 128C118 142 93 27 209 42" stroke="#dc9900" stroke-dasharray="5 8"/>' + [[55,126,-14],[116,82,-51],[186,43,-10]].map(([x,y,a])=>'<g transform="translate('+x+' '+y+') rotate('+a+')"><rect x="-18" y="-13" rx="4" width="36" height="26" fill="#fff"/><path d="M-12-16H3m-15 32H3" stroke-width="6"/><path d="M-5 0H9l-5-5m5 5-5 5"/></g>').join(""),
-  };
-  function diagram(image) {
-    if (!image) return "";
-    return icon[image] ? '<svg aria-hidden="true" viewBox="0 0 240 172" fill="none" stroke="#263f56" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">' + icon[image] + '</svg>' :
-      '<img src="' + esc(image) + '" alt="">';
+  function project(p) {
+    const fields = [["지급기관",p.funder],["연구비",p.budget],["연구기간",p.period],[p.outputType,p.output]];
+    const src = esc(p.image);
+    return '<article class="project" lang="ko"><a class="figure" href="' + src +
+      '" target="_blank" rel="noopener" aria-label="' + esc(p.title) +
+      ' 그림 크게 보기"><img loading="lazy" src="' + src + '" alt=""></a><div>' +
+      (p.program ? '<p class="program">' + esc(p.program) + '</p>' : '') +
+      '<h3>' + esc(p.title) + '</h3><dl>' + fields.map(([label,value]) =>
+        '<dt>' + esc(label) + '</dt><dd>' + esc(value || '—') + '</dd>').join('') +
+      '</dl></div></article>';
   }
-  $("#research").innerHTML = lab.projects.map(p =>
-    '<article class="project' + (p.image ? '' : ' no-photo') + '">' + diagram(p.image) +
-    '<div><h2>' + esc(p.title) + '</h2><p>' + esc(p.question) + '</p><p>' + esc(p.text) +
-    '</p><div class="links">' + links(p.links) + '</div></div></article>').join("");
+  const statuses = {ongoing:["Ongoing","진행 중"], completed:["Completed","종료"]};
+  $("#research").innerHTML = '<div class="project-nav">' +
+    Object.entries(statuses).map(([status,[name,ko]]) =>
+      '<a href="#' + status + '">' + name + ' <span lang="ko">' + ko + '</span></a>').join('') +
+    '</div>' + Object.entries(statuses).map(([status,[name,ko]]) => {
+      const items = lab.projects.filter(p => p.status === status);
+      return '<section id="' + status + '"><h2>' + name + ' <small lang="ko">' +
+        ko + ' · ' + items.length + '</small></h2>' + items.map(project).join('') + '</section>';
+    }).join('') + '<section class="resources"><h2>Research Code &amp; Videos</h2>' +
+    lab.resources.map(p => '<div><h3>' + esc(p.title) + '</h3><div class="links">' +
+      links(p.links) + '</div></div>').join('') + '</section>';
+
   $("#join-us").innerHTML = '<p>' + esc(lab.join.en) + '</p><h2 lang="ko">학부연구생 및 대학원생 모집</h2>' +
     '<p lang="ko">' + esc(lab.join.ko) + '</p><address>Prof. Seungyong Han · 한승용<br>' + contact +
     '<br>' + esc(lab.office) + ' · Jeonbuk National University<br>567 Baekje-daero, Deokjin-gu, Jeonju, Republic of Korea</address>' +
@@ -111,15 +134,19 @@
   const originalTitle = document.title;
   const nav = all("nav a");
   function showPage() {
-    const chosen = nav.find(a => a.hash === location.hash) || nav[0];
+    const anchor = location.hash.slice(1);
+    const isProject = Object.hasOwn(statuses,anchor);
+    const chosen = nav.find(a => a.hash === (isProject ? "#projects" : location.hash)) || nav[0];
     nav.forEach(a => a === chosen ? a.setAttribute("aria-current","page") : a.removeAttribute("aria-current"));
     all("[data-page]").forEach(section => section.hidden = "#" + section.dataset.page !== chosen.hash);
     document.title = chosen === nav[0] ? originalTitle : chosen.textContent + " · DSCL | Jeonbuk National University";
     close();
+    if (isProject) document.getElementById(anchor).scrollIntoView();
+    else if (location.hash !== "#main") window.scrollTo(0,0);
   }
   $("header").addEventListener("click",e => { if (e.target.closest("a")) close(); });
   window.addEventListener("hashchange",() => {
-    if (location.hash !== "#main") { showPage(); window.scrollTo(0,0); }
+    if (location.hash !== "#main") showPage();
     $("#main").focus({preventScroll:true});
   });
   showPage();
