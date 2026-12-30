@@ -1,9 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
-  <title>DSCL · Two grippers, one handoff</title>
-  <defs>
-    <path id="grip" d="M15 91A56 56 0 0 1 100 21Q106 27 100 34L84 50Q81 53 77 51L70 46H61L57 49C54 51 52 48 54 46L60 39Q62 37 65 37H76Q80 37 80 33V29Q80 26 76 26H64A38 38 0 0 0 27 73Q28 78 25 81Z"/>
-  </defs>
-  <use href="#grip" fill="#091d43"/>
-  <use href="#grip" transform="rotate(180 64 64)" fill="#142986"/>
-  <rect x="56" y="56" width="16" height="16" rx="2" transform="rotate(45 64 64)" fill="#091d43"/>
+  <title>DSCL · Mutual feedback</title>
+  <circle cx="64" cy="64" r="59" fill="white"/>
+  <g id="loop">
+    <path fill="#0b1e43" d="M32 114.75A60 60 0 0 1 96 13.25C117 33 94 67 64 61C35 55 5 87 32 114.75Z"/>
+    <path fill="white" d="M30 21Q71 -4 94 25L98 22L95 35L85 28L89 27Q72 2 30 21Z"/>
+    <circle cx="64" cy="37" r="12.5" fill="white"/>
+    <path stroke="#0b1e43" stroke-width="4" d="M56.5 37H71.5M64 29.5V44.5"/>
+  </g>
+  <g transform="rotate(180 64 64)">
+    <path fill="#1c71af" d="M32 114.75A60 60 0 0 1 96 13.25C117 33 94 67 64 61C35 55 5 87 32 114.75Z"/>
+    <path fill="white" d="M30 21Q71 -4 94 25L98 22L95 35L85 28L89 27Q72 2 30 21Z"/>
+    <circle cx="64" cy="37" r="12.5" fill="white"/>
+    <path stroke="#1c71af" stroke-width="4" d="M56.5 37H71.5"/>
+  </g>
 </svg>

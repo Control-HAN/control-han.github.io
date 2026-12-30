@@ -40,7 +40,8 @@ p{max-width:74ch}
 .animation{position:absolute;right:3%;bottom:7%;border:1px solid #dce1e7;background:#fffe;border-radius:50%;width:34px;height:34px;display:grid;place-items:center;color:#687583}
 .animation svg{fill:currentColor}
 .animation:hover{border-color:var(--navy);color:var(--navy)}
-.motto{text-align:center;font:normal clamp(34px,4.3vw,52px)/1.22 var(--serif);letter-spacing:-.025em;color:var(--ink);margin:10px auto 8px}
+.motto{display:flex;align-items:center;justify-content:center;gap:.46em;font:normal clamp(30px,4vw,48px)/1.28 var(--serif);letter-spacing:-.015em;color:var(--ink);margin:10px auto 8px}
+.motto i{font:normal .95em/1 var(--sans);color:var(--navy)}
 .labname{text-align:center;font:400 clamp(17px,1.7vw,21px)/1.5 var(--sans);letter-spacing:.035em;color:#405577;margin:auto}
 .shortcuts{display:flex;align-items:center;justify-content:center;margin:48px auto 50px;max-width:760px}
 .shortcuts a{flex:1;position:relative;display:flex;flex-direction:column;align-items:center;gap:11px;font:normal 23px/1.2 var(--serif);color:var(--ink)}
@@ -52,6 +53,8 @@ p{max-width:74ch}
 .intro p{max-width:70ch}
 .join-link{font:normal 22px/1.4 var(--serif);white-space:nowrap}
 .join-link span{color:var(--navy);margin-left:5px}
+[data-page="people"] .join-link{display:inline-block;padding:9px 17px;border-radius:4px;color:#ffdf32;background:var(--ink)}
+[data-page="people"] .join-link span{color:inherit}
 .news{margin:54px 0 20px}
 #updates{padding:0;margin:18px 0;list-style:none}
 #updates li{display:grid;grid-template-columns:140px 1fr;gap:16px;align-items:baseline;padding:19px 0}
@@ -102,6 +105,8 @@ p{max-width:74ch}
 .paper h3{font:600 20px/1.4 "Segoe UI",Arial,sans-serif}
 .paper p{font-size:16px;margin-top:6px;line-height:1.55;max-width:100%}
 .paper .venue{color:#535f6b}
+.top-ten{display:inline-flex;align-items:center;gap:4px;background:#daff40;color:#0b1e43;font:700 11px/1.25 var(--sans);letter-spacing:.025em;padding:3px 7px;border-radius:4px;vertical-align:middle;margin:-2px 7px 0 0;white-space:nowrap}
+.top-ten svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 .paper .links{margin-top:8px;font-size:15px}
 .paper details{display:inline}
 .paper summary{cursor:pointer;color:var(--link)}
@@ -121,9 +126,6 @@ p{max-width:74ch}
 .project dl{display:grid;grid-template-columns:85px 1fr;margin:13px 0 0;gap:5px 16px;font-size:15px;line-height:1.65}
 .project dt{color:#425675;font-weight:600}
 .project dd{margin:0;font-variant-numeric:tabular-nums;text-wrap:pretty}
-.resources>div{display:flex;align-items:baseline;gap:25px;border-top:1px solid var(--rule);padding:14px 0}
-.resources h3{font:600 16px/1.5 var(--sans);min-width:195px}
-.resources .links{margin:0;font-size:15px}
 
 #join-us{max-width:760px}
 #join-us p{font-size:18px;line-height:1.9}
@@ -161,7 +163,7 @@ footer div+div{display:flex;gap:18px}
   nav a{padding:3px 8px;border-bottom:1px solid var(--rule)}
   .scene{margin:18px auto 10px;width:calc(100% + 40px);margin-left:-20px}
   .animation{width:27px;height:27px;bottom:auto;top:0;right:2%}
-  .motto{font-size:clamp(22px,6.9vw,34px)}
+  .motto{font-size:clamp(15px,4.95vw,34px);gap:.32em}
   .labname{font-size:clamp(14px,3.9vw,19px)}
   .shortcuts{margin:33px -10px 34px}
   .shortcuts svg{width:34px;height:34px}
@@ -181,8 +183,6 @@ footer div+div{display:flex;gap:18px}
   .student{grid-template-columns:60px 1fr;gap:15px}
   .student svg{width:60px;padding:7px}
   .student .name{font-size:24px}
-  .resources>div{display:block}
-  .resources .links{margin-top:6px}
   .bio p{grid-template-columns:1fr;gap:0;margin-bottom:15px}
   .paper-year{display:block;padding-top:24px}
   .paper-year h2{margin-bottom:20px}

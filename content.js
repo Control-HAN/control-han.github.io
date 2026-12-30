@@ -13,6 +13,19 @@ const lab = {
       link: "https://doi.org/10.1016/j.isatra.2026.12.013",
     },
     {
+      date: "2026-11",
+      text: "At the JBNU Global PBL Showcase, our JX-SPIRIT team presented its research on robot state estimation. Visitors played a timing game, then a robot used a camera to locate their hand and offer them candy.",
+    },
+    {
+      date: "2026-11",
+      text: "We presented a poster at the IEMEK Fall Conference in Jeju on using a large language model and expert rules to tune reinforcement learning rewards for an inverted pendulum.",
+    },
+    {
+      date: "2026-10",
+      text: "At GCIMM 2026 in Jeonju, we gave a talk on using safe sets to control wheeled mobile robots performing repetitive tasks.",
+      link: "https://gcimm2026.org/program-tbc/",
+    },
+    {
       date: "2026-08",
       text: "Our work on behavior-informed temporal difference model predictive control was featured at the IFAC World Congress in Busan.",
       link: "https://skoge.folk.ntnu.no/prost/proceedings/ifac2026_IFACWC26_preprints/IFAC26_ContentListMedia_3.html#:~:text=Behavior-Informed%20Temporal%20Difference",
@@ -135,7 +148,7 @@ const lab = {
       icon: "force"
     },
     {
-      group: "Undergraduate Researchers",
+      group: "Undergraduate Students",
       name: "Min Jae Moon",
       korean: "문민재",
       role: "Undergraduate Researcher",
@@ -148,6 +161,14 @@ const lab = {
       icon: "docking"
     },
   ],
+
+  // 2025 JIF 분야별 순위가 상위 10% 이내인 학술지와 해당 분야.
+  topJournals: {
+    "ISA Transactions": "Engineering, Multidisciplinary",
+    "IEEE Transactions on Fuzzy Systems": "Engineering, Electrical & Electronic",
+    "Applied Mathematics and Computation": "Mathematics, Applied",
+    "International Journal of Robust and Nonlinear Control": "Mathematics, Applied",
+  },
 
   // 논문은 연도별로 묶입니다. DOI, code, pdf가 없는 경우 해당 줄을 생략합니다.
   papers: [
@@ -396,7 +417,7 @@ const lab = {
   ],
 
   // 프로젝트. status는 진행 중이면 ongoing, 종료했으면 completed입니다.
-  // image는 저장소의 그림 파일명입니다. 확인되지 않은 값은 null로 둡니다.
+  // image는 저장소의 그림 파일명입니다.
   projects: [
     {
       status: "ongoing",
@@ -406,7 +427,7 @@ const lab = {
       funder: "한국연구재단",
       budget: "3억 1,500만 원",
       period: "2026.09 – 2031.08",
-      outputType: "목표 결과물",
+      outputType: "목표 성과",
       output: "시뮬레이션과 실제 로봇의 동역학 오차를 반영한 안정성 조건 도출 및 자가조율 제어기 실증"
     },
     {
@@ -415,9 +436,9 @@ const lab = {
       title: "인간 행동 학습 메커니즘 기반 자율 성장형 전신 제어 프레임워크",
       image: "jin.png",
       funder: "한국연구재단",
-      budget: "9억 7,500만 원 (공동과제 총액)",
+      budget: "9억 7,500만 원",
       period: "2026.03 – 2031.02",
-      outputType: "목표 결과물",
+      outputType: "목표 성과",
       output: "모방학습과 안정성 분석을 결합한 휴머노이드 전신 제어기 개발 및 행동 오차의 자율 학습 검증"
     },
     {
@@ -428,8 +449,8 @@ const lab = {
       funder: "전북대학교",
       budget: "3,000만 원",
       period: "2026.08 – 2027.01",
-      outputType: "현재 성과",
-      output: "이기종 로봇의 정책 모방학습 및 다중 이동로봇 충돌 회피 시뮬레이션, 국제 공동논문 3편 집필 중"
+      outputType: "목표 성과",
+      output: "물리정보 신경망을 활용해 한 로봇이 학습한 동작을 팔 길이와 관절 수가 다른 로봇에 전이하는 기술 개발"
     },
     {
       status: "ongoing",
@@ -437,9 +458,9 @@ const lab = {
       title: "제조 자율화를 위한 공간인지·이상탐지·최적제어 융합형 경량 로봇지능 기술 개발",
       image: "rha.svg",
       funder: "전북대학교",
-      budget: "2억 원 (1차년도 팀 전체)",
+      budget: "2억 원",
       period: "2026.11 – 2027.02",
-      outputType: "목표 결과물",
+      outputType: "목표 성과",
       output: "제조 자율화용 경량 로봇지능 기술 개발, SCI급 논문 2편 및 특허 출원 또는 등록 1건 이상"
     },
     {
@@ -448,10 +469,10 @@ const lab = {
       title: "AI 스타펠로우십 지원 · 전북대학교 지역주도형 VITAL센터",
       image: "ai.png",
       funder: "과학기술정보통신부·정보통신기획평가원",
-      budget: "115억 5,000만 원 (센터 총액, 기관부담금 포함)",
+      budget: "115억 5,000만 원",
       period: "2026.07 – 2031.12",
-      outputType: "현재 성과",
-      output: "반려동물 재활 보조용 PiPER 로봇의 접촉력 추정 시뮬레이션 환경 구축 및 데이터 4,000쌍 평가"
+      outputType: "목표 성과",
+      output: "반려동물과 로봇 간의 상호작용을 위한 AI 학습 모델 및 제어 기술 개발"
     },
     {
       status: "ongoing",
@@ -459,9 +480,9 @@ const lab = {
       title: "특수목적 모빌리티 열관리×AI 융합 인재양성팀(HEAT)",
       image: "flex.jpg",
       funder: "전북대학교",
-      budget: "8,000만 원 (팀 전체)",
+      budget: "8,000만 원",
       period: "2026.09 – 2027.02",
-      outputType: "목표 결과물",
+      outputType: "목표 성과",
       output: "전동 건설기계 배터리의 예측 기반 열관리 제어 알고리즘 개발, SCIE 논문 2편 및 AIX-PBL 교과목 1개 개설"
     },
     {
@@ -472,18 +493,8 @@ const lab = {
       funder: "전북대학교",
       budget: "1,300만 원",
       period: "2026.05 – 2027.02",
-      outputType: "현재 성과",
-      output: "Panda 로봇의 관절 상태 추정 실험 및 비선형 동적 시스템의 물리 상태 추정 기술 특허 출원"
-    },
-    {
-      status: "ongoing",
-      title: "중소기업 공동연구",
-      image: "sme.svg",
-      funder: null,
-      budget: null,
-      period: null,
-      outputType: "결과물",
-      output: null
+      outputType: "목표 성과",
+      output: "시뮬레이션에서 학습한 로봇의 실제 제어 오차를 줄이기 위한 상태 추정 필터와 예측 제어 기술 개발"
     },
     {
       status: "completed",
@@ -491,8 +502,8 @@ const lab = {
       title: "스마트팜 작업 성능 개선을 위한 시각-언어-행동 모델 기반 전신제어 기술 개발",
       image: "ris2.svg",
       funder: "전북대학교 RISE사업단",
-      budget: "500만 원 (계획서 기준)",
-      period: "2026.05.01 – 2026.08.31 (참여연구원 활동기간)",
+      budget: "500만 원",
+      period: "2026.05.01 – 2026.08.31",
       outputType: "계획 결과물",
       output: "시각·언어·행동 모델 기반 작업 계획과 이동로봇·로봇팔 통합 전신제어 기술"
     },
@@ -501,7 +512,7 @@ const lab = {
       title: "멀티파워소스 및 다단변속기 전동화 시스템 효율 검토기법 개발",
       image: "car.png",
       funder: "현대자동차·기아",
-      budget: "8,500만 원 (공동과제 총액)",
+      budget: "8,500만 원",
       period: "2025.06.23 – 2026.06.19",
       outputType: "결과물",
       output: "비선형계획법과 동적계획법 기반 주행 모드 최적화 코드 및 연비 해석 결과"
@@ -512,7 +523,7 @@ const lab = {
       title: "대규모 언어모델 기반 퍼지 강화학습 프레임워크 개발",
       image: "young.jpg",
       funder: "전북대학교",
-      budget: "3,000만 원 (기자재 지원)",
+      budget: "3,000만 원",
       period: "2025.07.01 – 2026.01.31",
       outputType: "결과물",
       output: "MuJoCo 기반 7축 로봇팔 제어 환경, 퍼지 조율 시스템과 TD-MPC·대규모 언어모델 연동 프레임워크"
@@ -523,8 +534,8 @@ const lab = {
       title: "힘 센서리스 기반 이동식 다관절 로봇의 노지작물 안전 수확 제어시스템 개발",
       image: "ris1.svg",
       funder: "전북대학교 RISE사업단",
-      budget: "500만 원 (계획서 기준)",
-      period: "2025.09.01 – 2026.01.31 (참여연구원 활동기간)",
+      budget: "500만 원",
+      period: "2025.09.01 – 2026.01.31",
       outputType: "계획 결과물",
       output: "이동식 다관절 로봇 모의환경, 접촉력 추정기와 작물 수확용 제어기"
     },
@@ -543,7 +554,7 @@ const lab = {
       title: "안티드론 대상 사이버공격에 강인한 제어 메커니즘 연구개발",
       image: "kaeri.svg",
       funder: "한국원자력연구원",
-      budget: "2,058만 원 (부가세 포함)",
+      budget: "2,058만 원",
       period: "2025.06.18 – 2025.11.15",
       outputType: "결과물",
       output: "무인기 자세 안정화 제어기, MATLAB 시뮬레이션 검증 결과와 최종보고서"
@@ -567,50 +578,6 @@ const lab = {
       period: "2024.10.08 – 2025.01.31",
       outputType: "결과물",
       output: "강화학습과 제어공학을 연계한 15주 강의계획서, 주차별 교재와 강의 슬라이드"
-    },
-  ],
-
-  // 과제와 구분하여 기존 공개 연구 코드와 영상을 모아 둡니다.
-  resources: [
-    {
-      title: "Self-Orchestrating Control",
-      links: { "Robot handoff animation": "handoff.webm" }
-    },
-    {
-      title: "Safe Robotics",
-      links: {
-        "Simulation video": "https://www.youtube.com/watch?v=yvaKDnukAI8",
-        Code: "https://github.com/Control-HAN/PIML-Panda-Dynamics-Learning-byHan"
-      }
-    },
-    {
-      title: "Learning-Based Control",
-      links: {
-        Paper: "https://doi.org/10.1016/j.isatra.2025.04.028",
-        Code: "https://github.com/Control-HAN/Learning-based-MPC"
-      }
-    },
-    {
-      title: "Cyber-Physical Systems",
-      links: {
-        Paper: "https://doi.org/10.1007/s12555-026-00019-4",
-        Code: "https://github.com/Control-HAN/Nonuniform-DataDrivenControl"
-      }
-    },
-    {
-      title: "Aerial Robotics",
-      links: {
-        "ISIE paper": "https://doi.org/10.1109/ISIE54533.2024.10595751",
-        Project: "https://control-han.github.io/UAV-IT2Fuzzy-Control/",
-        Code: "https://github.com/Control-HAN/UAV-IT2Fuzzy-Control"
-      }
-    },
-    {
-      title: "Mobile Robots",
-      links: {
-        "Tracking paper": "https://doi.org/10.14372/IEMEK.2021.16.4.119",
-        "MPC paper": "https://doi.org/10.5370/KIEE.2018.67.2.308"
-      }
     },
   ],
 

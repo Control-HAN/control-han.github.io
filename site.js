@@ -75,9 +75,13 @@
   }
   function paper(p) {
     const resources = { DOI:p.doi && "https://doi.org/" + p.doi, PDF:p.pdf, Program:p.program, Code:p.code };
+    const field = p.type !== "conference" && lab.topJournals[p.venue];
+    const rank = field ? "JCR · 2025 JIF · Top 10% in " + esc(field) : "";
+    const badge = field ? '<span class="top-ten" role="img" aria-label="' + rank + '" title="' + rank +
+      '"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2h8v3c0 3-1.8 5-4 5S4 8 4 5zM4 3H1.5C1.5 6 3 7.5 5 7.5M12 3h2.5c0 3-1.5 4.5-3.5 4.5M8 10v3M5 14h6"/></svg>TOP 10%</span>' : "";
     return '<article class="paper"><h3>' + esc(p.title) + '</h3><p>' +
       esc(p.authors).replaceAll("Seungyong Han","<strong>Seungyong Han</strong>") +
-      '</p><p class="venue"><em>' + esc(p.venue) + '</em>' + (p.details ? ' · ' + esc(p.details) : '') +
+      '</p><p class="venue">' + badge + '<em>' + esc(p.venue) + '</em>' + (p.details ? ' · ' + esc(p.details) : '') +
       '</p><div class="links">' + links(resources) + '<details><summary>BibTeX</summary><pre>' +
       esc(citation(p)) + '</pre></details></div></article>';
   }
@@ -116,9 +120,7 @@
       const items = lab.projects.filter(p => p.status === status);
       return '<section id="' + status + '"><h2>' + name + ' <small lang="ko">' +
         ko + ' · ' + items.length + '</small></h2>' + items.map(project).join('') + '</section>';
-    }).join('') + '<section class="resources"><h2>Research Code &amp; Videos</h2>' +
-    lab.resources.map(p => '<div><h3>' + esc(p.title) + '</h3><div class="links">' +
-      links(p.links) + '</div></div>').join('') + '</section>';
+    }).join('');
 
   $("#join-us").innerHTML = '<p>' + esc(lab.join.en) + '</p><h2 lang="ko">학부연구생 및 대학원생 모집</h2>' +
     '<p lang="ko">' + esc(lab.join.ko) + '</p><address>Prof. Seungyong Han · 한승용<br>' + contact +
