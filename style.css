@@ -40,8 +40,7 @@ p{max-width:74ch}
 .animation{position:absolute;right:3%;bottom:7%;border:1px solid #dce1e7;background:#fffe;border-radius:50%;width:34px;height:34px;display:grid;place-items:center;color:#687583}
 .animation svg{fill:currentColor}
 .animation:hover{border-color:var(--navy);color:var(--navy)}
-.motto{display:flex;align-items:center;justify-content:center;gap:.46em;font:normal clamp(30px,4vw,48px)/1.28 var(--serif);letter-spacing:-.015em;color:var(--ink);margin:10px auto 8px}
-.motto i{font:normal .95em/1 var(--sans);color:var(--navy)}
+.motto{text-align:center;text-wrap:balance;font:700 clamp(30px,4vw,48px)/1.28 var(--serif);letter-spacing:-.015em;margin:10px auto 8px}
 .labname{text-align:center;font:400 clamp(17px,1.7vw,21px)/1.5 var(--sans);letter-spacing:.035em;color:#405577;margin:auto}
 .shortcuts{display:flex;align-items:center;justify-content:center;margin:48px auto 50px;max-width:760px}
 .shortcuts a{flex:1;position:relative;display:flex;flex-direction:column;align-items:center;gap:11px;font:normal 23px/1.2 var(--serif);color:var(--ink)}
@@ -51,18 +50,26 @@ p{max-width:74ch}
 .shortcuts a:hover svg{transform:translateY(-3px)}
 .intro{padding:30px 0;border-block:1px solid var(--rule);display:flex;gap:45px;align-items:center;justify-content:space-between}
 .intro p{max-width:70ch}
-.join-link{font:normal 22px/1.4 var(--serif);white-space:nowrap}
-.join-link span{color:var(--navy);margin-left:5px}
-[data-page="people"] .join-link{display:inline-block;padding:9px 17px;border-radius:4px;color:#ffdf32;background:var(--ink)}
-[data-page="people"] .join-link span{color:inherit}
+.join-link{display:inline-block;padding:9px 17px;border-radius:4px;color:#ffdf32;background:var(--ink);font:normal 22px/1.4 var(--serif);white-space:nowrap}
+.join-link span{margin-left:5px}
 .news{margin:54px 0 20px}
-#updates{padding:0;margin:18px 0;list-style:none}
-#updates li{display:grid;grid-template-columns:140px 1fr;gap:16px;align-items:baseline;padding:19px 0}
-#updates time,.year{font-weight:600;letter-spacing:.07em;text-transform:uppercase;font-size:14px;color:var(--navy)}
-#updates time:before{display:inline-block;content:"";background:var(--navy);width:7px;height:7px;border-radius:50%;margin:0 12px 2px 0}
-#updates a{color:var(--body)}
-#updates a:after,.links a:after{content:" ↗";font-size:.85em;color:var(--navy)}
-#updates li+li{border-top:1px solid #edf0f2}
+.news ul{padding:0;margin:0;list-style:none}
+#updates{margin-top:18px}
+.news li{display:grid;grid-template-columns:140px 1fr;gap:16px;align-items:baseline;padding:19px 0}
+.news time,.year{font-weight:600;letter-spacing:.07em;text-transform:uppercase;font-size:14px;color:var(--navy)}
+.news time:before{display:inline-block;content:"";background:var(--navy);width:7px;height:7px;border-radius:50%;margin:0 12px 2px 0}
+.news a{color:var(--body)}
+.news a:after,.links a:after{content:" ↗";font-size:.85em;color:var(--navy)}
+.news a:after{content:"\00a0↗"}
+.news li+li{border-top:1px solid #edf0f2}
+.news li [lang="ko"]{display:block;color:#42678b;word-break:keep-all;overflow-wrap:anywhere;margin-top:4px}
+.more-news summary{display:flex;align-items:center;justify-content:center;gap:12px;padding:12px 0;border-block:1px solid var(--rule);cursor:pointer;color:var(--ink);font-weight:600;list-style:none}
+.more-news summary::-webkit-details-marker{display:none}
+.more-news summary:hover{background:#f5f9fd}
+.more-news summary [lang="ko"]{margin-left:6px;color:#42678b}
+.more-news summary:after{content:"";width:7px;height:7px;border:solid currentColor;border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg)}
+.more-news[open] summary:after{transform:translateY(2px) rotate(225deg)}
+.more-news[open] .expand,.more-news:not([open]) .collapse{display:none}
 .inner{margin-top:60px}
 .inner>h1{margin-bottom:24px}
 .sub{font-size:18px;margin-bottom:24px}
@@ -163,7 +170,7 @@ footer div+div{display:flex;gap:18px}
   nav a{padding:3px 8px;border-bottom:1px solid var(--rule)}
   .scene{margin:18px auto 10px;width:calc(100% + 40px);margin-left:-20px}
   .animation{width:27px;height:27px;bottom:auto;top:0;right:2%}
-  .motto{font-size:clamp(15px,4.95vw,34px);gap:.32em}
+  .motto{font-size:clamp(17px,5.6vw,34px)}
   .labname{font-size:clamp(14px,3.9vw,19px)}
   .shortcuts{margin:33px -10px 34px}
   .shortcuts svg{width:34px;height:34px}
@@ -171,8 +178,8 @@ footer div+div{display:flex;gap:18px}
   .intro{flex-direction:column;padding:22px 0;align-items:start;gap:13px}
   .join-link{font-size:20px}
   .news,.inner{margin-top:33px}
-  #updates li{display:block;padding:14px 0}
-  #updates time{display:block;font-size:12px;margin-bottom:4px}
+  .news li{display:block;padding:14px 0}
+  .news time{display:block;font-size:12px;margin-bottom:4px}
   .member,.project{display:block;margin-bottom:30px}
   .member img{max-width:160px;margin-bottom:22px}
   .figure{max-width:360px;margin:0 auto 20px}

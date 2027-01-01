@@ -3,51 +3,60 @@
 const lab = {
   email: "hansy@jbnu.ac.kr",
   office: "Engineering Building 4, Room 318",
-  summary: "At Jeonbuk National University, we study how robots can adjust their actions in response to people and other robots. We design feedback controllers that let each partner pursue its own goal while sharing a workspace safely.",
+  summary: "We study system dynamics and design controllers that adapt their own goals and actions to their surroundings.",
 
-  // 첫 화면 소식. link는 선택 사항입니다.
+  // 첫 화면 소식. text는 영어, ko는 한국어이며 link는 선택 사항입니다.
   news: [
     {
       date: "2026-12",
       text: "Our paper on policy imitation for model predictive control with bilinear constraints is now online in ISA Transactions.",
+      ko: "쌍선형 제약조건이 있는 모델 예측 제어를 위한 정책 모방 기법에 관한 논문이 ISA Transactions에 온라인으로 게재되었습니다.",
       link: "https://doi.org/10.1016/j.isatra.2026.12.013",
     },
     {
       date: "2026-11",
       text: "At the JBNU Global PBL Showcase, our JX-SPIRIT team presented its research on robot state estimation. Visitors played a timing game, then a robot used a camera to locate their hand and offer them candy.",
+      ko: "전북대학교 글로벌 PBL 쇼케이스에서 JX-SPIRIT 팀이 로봇 상태 추정 연구를 소개했습니다. 관람객이 타이밍 게임을 마치면 로봇이 카메라로 손의 위치를 파악해 사탕을 건넸습니다.",
     },
     {
       date: "2026-11",
       text: "We presented a poster at the IEMEK Fall Conference in Jeju on using a large language model and expert rules to tune reinforcement learning rewards for an inverted pendulum.",
+      ko: "제주에서 열린 IEMEK 추계학술대회에서 대규모 언어모델과 전문가 규칙을 활용해 역진자 제어를 위한 강화학습 보상을 조정하는 방법을 포스터로 발표했습니다.",
     },
     {
       date: "2026-10",
       text: "At GCIMM 2026 in Jeonju, we gave a talk on using safe sets to control wheeled mobile robots performing repetitive tasks.",
+      ko: "전주에서 열린 GCIMM 2026에서 안전 집합을 활용해 반복 작업을 수행하는 차륜형 이동로봇을 제어하는 방법을 구두로 발표했습니다.",
       link: "https://gcimm2026.org/program-tbc/",
     },
     {
       date: "2026-08",
       text: "Our work on behavior-informed temporal difference model predictive control was featured at the IFAC World Congress in Busan.",
+      ko: "부산에서 열린 IFAC 세계대회에서 행동 정보를 반영한 시간차 모델 예측 제어(TD-MPC) 연구가 소개되었습니다.",
       link: "https://skoge.folk.ntnu.no/prost/proceedings/ifac2026_IFACWC26_preprints/IFAC26_ContentListMedia_3.html#:~:text=Behavior-Informed%20Temporal%20Difference",
     },
     {
       date: "2026-04",
       text: "Our study on safe control with nonuniformly sampled data appeared in the International Journal of Control, Automation and Systems.",
+      ko: "불균일한 시간 간격으로 수집한 데이터를 활용한 안전 제어 연구가 International Journal of Control, Automation and Systems에 게재되었습니다.",
       link: "https://doi.org/10.1007/s12555-026-00019-4",
     },
     {
       date: "2026-02",
       text: "Prof. Han discussed model-based and model-free control of mechanical systems at the KRoC Early-Career Researchers Session.",
+      ko: "한승용 교수가 KRoC 신진연구자 세션에서 기계 시스템의 모델 기반 제어와 모델 프리 제어를 주제로 발표했습니다.",
       link: "https://kros.org/Conference/ConferenceView.asp?AC=0&CODE=CC20250902&CpPage=299",
     },
     {
       date: "2025-06",
       text: "Prof. Han presented his work on safe cyber-physical systems at the ICROS Outstanding Early-Career Researchers Session.",
+      ko: "한승용 교수가 ICROS 우수 신진연구자 세션에서 사이버 물리 시스템의 안전성에 관한 연구를 발표했습니다.",
       link: "https://hpcforum.kr/release/page?id=250627104213705",
     },
     {
       date: "2024-09",
       text: "Prof. Han joined Jeonbuk National University and established the Dynamic Systems and Control Lab.",
+      ko: "한승용 교수가 전북대학교에 부임해 동적 시스템 및 제어 연구실을 설립했습니다.",
       link: "https://gsee.knu.ac.kr/content/news.html?fidx=103142&pg=vv",
     },
   ],
@@ -461,7 +470,7 @@ const lab = {
       budget: "2억 원",
       period: "2026.11 – 2027.02",
       outputType: "목표 성과",
-      output: "제조 자율화용 경량 로봇지능 기술 개발, SCI급 논문 2편 및 특허 출원 또는 등록 1건 이상"
+      output: "제조 자율화용 경량 로봇지능 기술 개발"
     },
     {
       status: "ongoing",
@@ -483,7 +492,7 @@ const lab = {
       budget: "8,000만 원",
       period: "2026.09 – 2027.02",
       outputType: "목표 성과",
-      output: "전동 건설기계 배터리의 예측 기반 열관리 제어 알고리즘 개발, SCIE 논문 2편 및 AIX-PBL 교과목 1개 개설"
+      output: "전동 건설기계 배터리의 예측 기반 열관리 제어 알고리즘 개발"
     },
     {
       status: "ongoing",
@@ -510,7 +519,7 @@ const lab = {
     {
       status: "completed",
       title: "멀티파워소스 및 다단변속기 전동화 시스템 효율 검토기법 개발",
-      image: "car.png",
+      image: "car.png?v=4",
       funder: "현대자동차·기아",
       budget: "8,500만 원",
       period: "2025.06.23 – 2026.06.19",
@@ -541,23 +550,13 @@ const lab = {
     },
     {
       status: "completed",
-      title: "지능제어시스템 온라인 강의 콘텐츠 제작",
-      image: "lec.svg",
-      funder: "㈜케이브레인컴퍼니",
-      budget: "900만 원",
-      period: "2025.10.13 – 2026.01.31",
-      outputType: "결과물",
-      output: "3학점 온라인 강의의 39차시 강의계획서와 세부설계안"
-    },
-    {
-      status: "completed",
       title: "안티드론 대상 사이버공격에 강인한 제어 메커니즘 연구개발",
       image: "kaeri.svg",
       funder: "한국원자력연구원",
       budget: "2,058만 원",
       period: "2025.06.18 – 2025.11.15",
       outputType: "결과물",
-      output: "무인기 자세 안정화 제어기, MATLAB 시뮬레이션 검증 결과와 최종보고서"
+      output: "사이버 공격에 강인한 무인드론 자세 제어기술 개발"
     },
     {
       status: "completed",
@@ -567,23 +566,13 @@ const lab = {
       budget: "600만 원",
       period: "2025.08.13 – 2025.09.12",
       outputType: "결과물",
-      output: "Python 기반 수집 도구, 획 단위로 주석을 단 한글 필기 데이터셋과 수집 방법 보고서"
-    },
-    {
-      status: "completed",
-      title: "IAB 제어공학 융복합교육과정 개발",
-      image: "iab.svg",
-      funder: "전북대학교 글로벌융합대학",
-      budget: "1,300만 원",
-      period: "2024.10.08 – 2025.01.31",
-      outputType: "결과물",
-      output: "강화학습과 제어공학을 연계한 15주 강의계획서, 주차별 교재와 강의 슬라이드"
+      output: "Python 기반 수집 도구, 획 단위로 주석을 단 한글 필기 데이터셋"
     },
   ],
 
   // 모집 안내
   join: {
     en: "We welcome undergraduate and graduate students interested in robotics, physical AI, or the intersection of control theory and machine learning. If you’d like to work with us, contact Prof. Seungyong Han and tell us which research question interests you.",
-    ko: "동적 시스템 및 제어 연구실에서는 제어·AI 융합 기술, 피지컬 AI, 로보틱스 분야에 관심 있는 학부연구생 및 대학원생을 모집합니다. 대학원 진학 또는 학부연구생 활동을 희망하는 학생은 관심 있는 연구 주제와 함께 한승용 교수에게 편하게 연락하시기 바랍니다.",
+    ko: "동적 시스템 및 제어 연구실에서는 피지컬 AI, 제어·AI 융합 기술, 로보틱스 분야에 관심 있는 학부연구생 및 대학원생을 모집합니다. 대학원 진학 또는 학부연구생 활동을 희망하는 학생은 관심 있는 연구 주제와 함께 한승용 교수에게 편하게 연락하시기 바랍니다.",
   },
 };

@@ -6,9 +6,9 @@
   <meta name="description" content="Dynamic Systems and Control Lab at Jeonbuk National University. We develop self-orchestrating control for robots that work alongside people and other robots.">
   <title>DSCL · Dynamic Systems and Control Lab | Jeonbuk National University</title>
   <link rel="icon" href="mark.svg?v=3" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css?v=3">
-  <script defer src="content.js?v=3"></script>
-  <script defer src="site.js?v=3"></script>
+  <link rel="stylesheet" href="style.css?v=4">
+  <script defer src="content.js?v=4"></script>
+  <script defer src="site.js?v=4"></script>
   <script defer src="robot.js?v=2"></script>
 </head>
 <body>
@@ -39,7 +39,7 @@
           <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M5 3h3v14H5zm7 0h3v14h-3z"/></svg>
         </button>
       </div>
-      <h1 class="motto"><span>Modeling</span> <i aria-hidden="true">→</i> <span>Learning</span> <i aria-hidden="true">→</i> <span>Control</span></h1>
+      <h1 class="motto">Control That Adapts as We Do.</h1>
       <p class="labname">Dynamic Systems and Control Lab</p>
       <div class="shortcuts">
         <a href="#people">
@@ -62,12 +62,19 @@
       <section class="news" aria-labelledby="news-label">
         <h2 id="news-label">Recent News</h2>
         <ul id="updates"></ul>
+        <details class="more-news" hidden>
+          <summary>
+            <span class="expand">Show more <span lang="ko">더보기</span></span>
+            <span class="collapse">Show less <span lang="ko">접기</span></span>
+          </summary>
+          <ul id="older-updates"></ul>
+        </details>
       </section>
     </section>
     <section data-page="people" class="inner" hidden>
       <h1>People</h1>
       <div id="roster"></div>
-      <a href="#join" class="join-link">Join our research group <span>→</span></a>
+      <a href="#join" class="join-link">Join the lab <span>→</span></a>
     </section>
     <section data-page="publications" class="inner" hidden>
       <h1>Publications</h1>

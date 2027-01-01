@@ -13,12 +13,17 @@
   $("#mail").href = email;
   $("#mail").textContent = lab.email;
   $("#summary").textContent = lab.summary;
-  $("#updates").innerHTML = [...lab.news].sort(recentFirst).map(n => {
+  const newsLimit = 5;
+  const newsItems = [...lab.news].sort(recentFirst).map(n => {
     const date = new Date(n.date + "-01T00:00Z");
     const label = date.toLocaleDateString("en-US",{month:"short",year:"numeric",timeZone:"UTC"});
     return '<li><time datetime="' + esc(n.date) + '">' + label + '</time><span>' +
-      (n.link ? link(n.link,n.text) : esc(n.text)) + '</span></li>';
-  }).join("");
+      (n.link ? link(n.link,n.text) : esc(n.text)) +
+      (n.ko ? '<span lang="ko">' + esc(n.ko) + '</span>' : '') + '</span></li>';
+  });
+  $("#updates").innerHTML = newsItems.slice(0,newsLimit).join("");
+  $("#older-updates").innerHTML = newsItems.slice(newsLimit).join("");
+  $(".more-news").hidden = newsItems.length <= newsLimit;
 
   // Each diagram depicts a student's research area without using a portrait.
   const icons = {
@@ -124,8 +129,7 @@
 
   $("#join-us").innerHTML = '<p>' + esc(lab.join.en) + '</p><h2 lang="ko">학부연구생 및 대학원생 모집</h2>' +
     '<p lang="ko">' + esc(lab.join.ko) + '</p><address>Prof. Seungyong Han · 한승용<br>' + contact +
-    '<br>' + esc(lab.office) + ' · Jeonbuk National University<br>567 Baekje-daero, Deokjin-gu, Jeonju, Republic of Korea</address>' +
-    '<div class="links">' + link("#projects","Explore our projects") + link("#publications","Read our papers") + '</div>';
+    '<br>' + esc(lab.office) + ' · Jeonbuk National University<br>567 Baekje-daero, Deokjin-gu, Jeonju, Republic of Korea</address>';
 
   const button = $(".menu");
   const close = () => button.setAttribute("aria-expanded","false");
