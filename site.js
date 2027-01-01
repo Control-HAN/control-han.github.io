@@ -38,8 +38,8 @@
       (p.korean ? ' <small lang="ko">' + esc(p.korean) + '</small>' : '') + '</h3>';
     const role = '<p class="muted">' + esc(p.role) + '</p>';
     if (p.keywords) {
-      return '<article class="student"><svg viewBox="0 0 80 80" aria-hidden="true">' +
-        (icons[p.icon] || '') + '</svg><div>' + name + role +
+      const icon = icons[p.icon] ? '<svg viewBox="0 0 80 80" aria-hidden="true">' + icons[p.icon] + '</svg>' : '';
+      return '<article class="student">' + icon + '<div>' + name + role +
         link('mailto:' + p.email,p.email) + '<p class="keywords">' +
         p.keywords.map(esc).join(' · ') + '</p></div></article>';
     }
@@ -50,7 +50,6 @@
       '<li>' + esc(t) + '</li>').join('') + '</ul></section>').join('');
     return '<article class="member"><img src="' + esc(p.photo) + '" alt="' + esc(p.name) +
       '" width="590" height="787"><div>' + name + role +
-      '<p>' + esc(p.bio) + '</p><p>' + esc(p.research) + '</p>' +
       '<div class="email">' + contact + ' · ' + esc(lab.office) + '</div>' +
       '<div class="links">' + links(p.links) + '</div></div></article>' +
       '<div class="bio"><h3>Education</h3>' + degrees +

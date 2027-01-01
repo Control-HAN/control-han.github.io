@@ -16,7 +16,7 @@ const lab = {
     {
       date: "2026-11",
       text: "At the JBNU Global PBL Showcase, our JX-SPIRIT team presented its research on robot state estimation. Visitors played a timing game, then a robot used a camera to locate their hand and offer them candy.",
-      ko: "전북대학교 글로벌 PBL 쇼케이스에서 JX-SPIRIT 팀이 로봇 상태 추정 연구를 소개했습니다. 관람객이 타이밍 게임을 마치면 로봇이 카메라로 손의 위치를 파악해 사탕을 건넸습니다.",
+      ko: "전북대학교 글로벌 PBL 성과공유회에서 JX-SPIRIT 팀이 로봇 상태 추정 연구를 소개했습니다.",
     },
     {
       date: "2026-11",
@@ -56,19 +56,18 @@ const lab = {
     {
       date: "2024-09",
       text: "Prof. Han joined Jeonbuk National University and established the Dynamic Systems and Control Lab.",
-      ko: "한승용 교수가 전북대학교에 부임해 동적 시스템 및 제어 연구실을 설립했습니다.",
+      ko: "한승용 교수가 전북대학교에 부임하면서 동적 시스템 및 제어 연구실이 문을 열었습니다.",
       link: "https://gsee.knu.ac.kr/content/news.html?fidx=103142&pg=vv",
     },
   ],
 
-  // group이 같은 구성원은 자동으로 묶입니다. 학생의 icon은 연구 주제별 도식입니다.
+  // group이 같은 구성원은 자동으로 묶입니다. 학생의 icon은 선택 사항입니다.
   people: [
     {
       group: "Principal Investigator",
       name: "Seungyong Han",
       korean: "한승용",
       role: "Assistant Professor · Jeonbuk National University",
-      bio: "I develop self-orchestrating controllers that help robots work safely with people and other robots. Each partner has its own dynamics, intentions and goals. In a shared workspace, a robot might need to slow its reach so a person can finish a precise movement. My goal is for both partners to adapt to each other and complete their own tasks safely.",
       photo: "han.webp",
       contact: true,
       links: {
@@ -103,19 +102,14 @@ const lab = {
           "Digital Control (디지털제어)",
           "Reinforcement Learning (강화학습)"
         ]
-      },
-      research: "In my work supported by the National Research Foundation of Korea, I study how a robot can compare a world model’s predictions with real motion, learn the dynamics it missed and adjust its control policy while preserving stability."
+      }
     },
     {
       group: "Graduate Students",
       name: "Chien Do",
       role: "M.S. Student",
       email: "dvachien98@gmail.com",
-      keywords: [
-        "Control barrier functions",
-        "Safe robot manipulation"
-      ],
-      icon: "safety"
+      keywords: ["Safe robot control systems"]
     },
     {
       group: "Graduate Students",
@@ -123,12 +117,7 @@ const lab = {
       korean: "조현서",
       role: "M.S. Student",
       email: "dscl.hscho@gmail.com",
-      keywords: [
-        "Vision–language–action models",
-        "Robot manipulation",
-        "Neural filtering"
-      ],
-      icon: "vision"
+      keywords: ["Neural filtering"]
     },
     {
       group: "Graduate Students",
@@ -136,12 +125,7 @@ const lab = {
       korean: "이재원",
       role: "Integrated M.S.–Ph.D. Student",
       email: "dscl.jwlee@gmail.com",
-      keywords: [
-        "Zonotope-based reachability",
-        "Learning-based MPC",
-        "Mobile robots"
-      ],
-      icon: "reach"
+      keywords: ["Learning based control"]
     },
     {
       group: "Graduate Students",
@@ -149,12 +133,7 @@ const lab = {
       korean: "임현구",
       role: "M.S. Student",
       email: "dscl.hyun9@gmail.com",
-      keywords: [
-        "Robot manipulators",
-        "Contact force estimation",
-        "MuJoCo"
-      ],
-      icon: "force"
+      keywords: ["Physical AI"]
     },
     {
       group: "Undergraduate Students",
@@ -162,11 +141,7 @@ const lab = {
       korean: "문민재",
       role: "Undergraduate Researcher",
       email: "dscl.mjmoon@gmail.com",
-      keywords: [
-        "Mobile robot control",
-        "YOLO-based autonomous docking",
-        "Model predictive control"
-      ],
+      keywords: ["Mobile robot control"],
       icon: "docking"
     },
   ],
